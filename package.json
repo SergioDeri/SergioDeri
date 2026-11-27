@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
-    "luzia-cli": "^0.1.0",
+    "luzia-cli": "^0.2.0",
     "simple-icons": "^16.37.0",
     "vitest": "^5.1.0"
   }
