@@ -13,3 +13,6 @@ image.png
 image-cutout.png
 # Private notes: internal architecture and security details of the portfolio apps
 stack-apps.md
+
+# Compiled Knowledge Base (rebuilt by luzia build)
+.luzia/
