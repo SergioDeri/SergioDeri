@@ -18,14 +18,14 @@
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.7",
     "gsap": "^3.15.1",
-    "luzia-core": "^0.1.0",
+    "luzia-core": "^0.1.1",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
   },
   "devDependencies": {
     "@types/node": "^24.19.4",
-    "luzia-cli": "^0.2.0",
+    "luzia-cli": "^0.2.1",
     "simple-icons": "^16.37.0",
     "vitest": "^5.1.0"
   }
