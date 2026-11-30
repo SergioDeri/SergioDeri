@@ -4,7 +4,7 @@ export interface Project {
   dosName: string;
   description: string;
   /** Provisional CRT artwork, used until `image` is set. */
-  screen: "week" | "tickets" | "menu" | "vote";
+  screen: "week" | "tickets" | "menu" | "vote" | "chat";
   /** File name inside src/assets/projects, for a real screenshot. */
   image?: string;
   imageAlt?: string;
@@ -26,11 +26,15 @@ export const projects: Project[] = [
     inProduction: true,
   },
   {
-    name: "Oshinagaki",
-    dosName: "OSHINAGA",
-    description: "Online menu for restaurants.",
-    screen: "menu",
-    stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Vercel"],
+    name: "luzIA",
+    dosName: "LUZIA",
+    description:
+      "Open-source AI agent for developer portfolios: recruiters ask, luzIA answers from what you chose to share. A setup CLI, a server handler with RAG over your CV and a drop-in chat widget, all published on npm. It's the chat running on this site.",
+    screen: "chat",
+    image: "luzia.png",
+    imageAlt: "luzIA, the AI agent for developer portfolios, next to the command npx luzia init.",
+    url: "https://github.com/SergioDeri/luzia",
+    stack: ["TypeScript", "Node.js", "AI SDK", "RAG", "Embeddings", "Web Components", "npm"],
     inProduction: true,
   },
   {
@@ -39,6 +43,14 @@ export const projects: Project[] = [
     description: "Complete platform to follow projects, manage tickets and keep client data in one place.",
     screen: "tickets",
     stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Google OAuth", "Gmail API"],
+  },
+  {
+    name: "Oshinagaki",
+    dosName: "OSHINAGA",
+    description: "Online menu for restaurants.",
+    screen: "menu",
+    stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Vercel"],
+    inProduction: true,
   },
   {
     name: "ElegilosVos",

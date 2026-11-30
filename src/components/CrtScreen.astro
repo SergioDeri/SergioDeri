@@ -20,6 +20,12 @@ const tickets = [
   ["#0139", "invoice attached", "closed"],
   ["#0137", "new client intake", "closed"],
 ];
+const chat = [
+  ["visitor", "Is he open to remote work?"],
+  ["luzia", "Yes: remote, hybrid or on-site."],
+  ["visitor", "Where can I reach him?"],
+  ["luzia", "By email. Want the address?"],
+] as const;
 /** Strip heights as a share of the screen width. */
 const strips = [30, 24, 33, 20, 27, 31];
 ---
@@ -88,6 +94,17 @@ const strips = [30, 24, 33, 20, 27, 31];
             <span class="block h-[clamp(1.25rem,8cqw,3rem)] w-[42%] bg-magenta/70" />
           </div>
         </div>
+      )
+    }
+    {
+      screen === "chat" && (
+        <ul class="grid gap-2">
+          {chat.map(([speaker, text]) => (
+            <li class={`max-w-[80%] rounded-md border px-3 py-1.5 ${speaker === "luzia" ? "border-cyan/60 text-cyan" : "justify-self-end border-magenta/60"}`}>
+              {text}
+            </li>
+          ))}
+        </ul>
       )
     }
   </div>
