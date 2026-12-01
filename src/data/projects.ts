@@ -42,6 +42,8 @@ export const projects: Project[] = [
     dosName: "CLIENTEL",
     description: "Complete platform to follow projects, manage tickets and keep client data in one place.",
     screen: "tickets",
+    image: "clientelia.png",
+    imageAlt: "Clientelia: clients, support and projects in one place, next to a support pipeline with cases in New, In progress and Waiting.",
     stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Google OAuth", "Gmail API"],
   },
   {
