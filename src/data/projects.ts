@@ -21,6 +21,8 @@ export const projects: Project[] = [
     dosName: "TOSTAD",
     description: "SaaS platform for weekly food ordering at cafés.",
     screen: "week",
+    image: "tostadapp.png",
+    imageAlt: "tostad.app: your restaurant's orders, on your own page, with its waving toast mascot and options to order and pay from your phone with Mercado Pago or at the counter.",
     url: "https://tostad.app",
     stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "MercadoPago"],
     inProduction: true,
