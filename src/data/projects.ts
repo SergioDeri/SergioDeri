@@ -12,7 +12,6 @@ export interface Project {
   url?: string;
   /** Stack pills; the row is hidden while empty. */
   stack: string[];
-  inProduction?: boolean;
 }
 
 export const projects: Project[] = [
@@ -25,7 +24,6 @@ export const projects: Project[] = [
     imageAlt: "tostad.app: your restaurant's orders, on your own page, with its waving toast mascot and options to order and pay from your phone with Mercado Pago or at the counter.",
     url: "https://tostad.app",
     stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "MercadoPago"],
-    inProduction: true,
   },
   {
     name: "luzIA",
@@ -37,7 +35,6 @@ export const projects: Project[] = [
     imageAlt: "luzIA, the AI agent for developer portfolios, next to the command npx luzia init.",
     url: "https://github.com/SergioDeri/luzia",
     stack: ["TypeScript", "Node.js", "AI SDK", "RAG", "Embeddings", "Web Components", "npm"],
-    inProduction: true,
   },
   {
     name: "clientelia",
@@ -56,7 +53,6 @@ export const projects: Project[] = [
     image: "oshinagaki.png",
     imageAlt: "Oshinagaki: the whole menu, one scan away, next to two phones showing the cover and the drinks of a sample coffee shop menu.",
     stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Vercel"],
-    inProduction: true,
   },
   {
     name: "ElegilosVos",
