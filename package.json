@@ -20,7 +20,7 @@
     "astro": "^7.4.7",
     "gsap": "^3.15.1",
     "luzia-core": "^0.1.2",
-    "luzia-widget": "^0.1.4",
+    "luzia-widget": "^0.1.5",
     "sharp": "^0.35.5",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
