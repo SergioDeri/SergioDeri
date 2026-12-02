@@ -53,6 +53,8 @@ export const projects: Project[] = [
     dosName: "OSHINAGA",
     description: "Online menu for restaurants.",
     screen: "menu",
+    image: "oshinagaki.png",
+    imageAlt: "Oshinagaki: the whole menu, one scan away, next to two phones showing the cover and the drinks of a sample coffee shop menu.",
     stack: ["TypeScript", "React", "Node.js", "Express", "MongoDB", "Tailwind CSS", "Vercel"],
     inProduction: true,
   },
