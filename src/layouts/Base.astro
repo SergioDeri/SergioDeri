@@ -41,7 +41,6 @@ const image = new URL("/og.png", site.url).href;
         setTimeout(() => document.documentElement.classList.remove("loading"), 6000);
       }
     </script>
-    <script type="module" src="https://cdn.jsdelivr.net/npm/luzia-widget@0.1.2/dist/luzia-widget.js" is:inline></script>
   </head>
   <body>
     <Loader />
@@ -53,7 +52,22 @@ const image = new URL("/og.png", site.url).href;
     <div class="content">
       <slot />
     </div>
-    <luzia-widget endpoint="/api/luzia" avatar="/luzia-avatar.png" theme="dark" mode="bubble"></luzia-widget>
+    <luzia-widget
+      endpoint="/api/luzia"
+      avatar="/luzia-avatar.png"
+      avatar-speaking="/luzia-avatar-talking.svg"
+      avatar-waving="/luzia-hello.webp"
+      theme="dark"
+      mode="bubble"
+      suggested-questions={JSON.stringify([
+        "What experience does Sergio have?",
+        "What kind of role is Sergio looking for?",
+        "What projects has Sergio worked on?",
+      ])}
+    ></luzia-widget>
+    <script>
+      import 'luzia-widget/script';
+    </script>
     <script>
       const reveal = new IntersectionObserver(
         (entries) => {
