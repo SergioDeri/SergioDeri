@@ -61,7 +61,7 @@ export const projects: Project[] = [
     url: "https://elegilosvos.sergioderi.dev/",
     screen: "vote",
     image: "elegilosvos.png",
-    imageAlt: "ElegilosVos login screen: pixel-art logo over a football pitch, with Google and email sign-in.",
+    imageAlt: "ElegilosVos: pick your eleven, the crowd decides, next to a pixel-art pitch with a 4-3-3 in Peñarol shirts and the share of votes for each player.",
     stack: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "PWA", "Web Push"],
   },
 ];
