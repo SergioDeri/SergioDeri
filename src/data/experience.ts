@@ -2,6 +2,8 @@ import type { Period } from "../lib/period";
 
 export interface Role extends Period {
   company: string;
+  /** Company website, linked next to the pill. */
+  url: string;
   /** Colour of the company pill. */
   color: "cyan" | "magenta" | "violet" | "white";
   title: string;
@@ -11,6 +13,7 @@ export interface Role extends Period {
 export const experience: Role[] = [
   {
     company: "Virtualtech",
+    url: "https://virtualtech.com.co",
     color: "cyan",
     title: "Customer Support Engineer",
     start: "2026-08",
@@ -19,6 +22,7 @@ export const experience: Role[] = [
   },
   {
     company: "Nortal",
+    url: "https://nortal.com",
     color: "violet",
     title: "Development Support & QA Engineer",
     start: "2025-09",
@@ -28,6 +32,7 @@ export const experience: Role[] = [
   },
   {
     company: "Net2Phone",
+    url: "https://www.net2phone.com",
     color: "magenta",
     title: "Backend & Full-Stack Developer",
     start: "2022-06",
@@ -37,6 +42,7 @@ export const experience: Role[] = [
   },
   {
     company: "Net2Phone",
+    url: "https://www.net2phone.com",
     color: "magenta",
     title: "Tier 2 Support Engineer Lead",
     start: "2020-07",
@@ -46,6 +52,7 @@ export const experience: Role[] = [
   },
   {
     company: "Isbel",
+    url: "https://isbel.com",
     color: "white",
     title: "Modem Technician",
     start: "2019-07",

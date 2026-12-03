@@ -22,9 +22,21 @@ const pillColors: Record<Role["color"], string> = {
             {formatPeriod(role)}
           </p>
           <div class="border-l border-line pb-14 pl-7 md:pl-10">
-            <p class={`w-fit rounded-full border px-3 py-0.5 text-sm font-medium ${pillColors[role.color]}`}>
-              {role.company}
-            </p>
+            <div class="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <p class={`w-fit rounded-full border px-3 py-0.5 text-sm font-medium ${pillColors[role.color]}`}>
+                {role.company}
+              </p>
+              <a
+                href={role.url}
+                target="_blank"
+                rel="noopener"
+                class="more-link py-0.5 font-mono text-sm text-muted transition-colors duration-150"
+              >
+                {new URL(role.url).hostname.replace(/^www\./, "")}
+                <span aria-hidden="true">↗</span>
+                <span class="sr-only"> (opens in a new tab)</span>
+              </a>
+            </div>
             <h3 class="mt-3 text-2xl leading-snug font-semibold">{role.title}</h3>
             <p class="mt-2 max-w-[65ch] text-pretty text-muted">{role.description}</p>
           </div>
