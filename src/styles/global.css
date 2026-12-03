@@ -254,6 +254,29 @@ html.loading {
     }
   }
 
+  /* The expanded part of a project card. Without scripts it stays open and the toggle is hidden. */
+  html:not(.js) :is(.more-toggle, .more-close) {
+    display: none;
+  }
+
+  .project-details {
+    display: grid;
+  }
+
+  .js .project-details {
+    grid-template-rows: 0fr;
+    visibility: hidden;
+    transition:
+      grid-template-rows 420ms var(--ease-out-strong),
+      visibility 0s 420ms;
+  }
+
+  .js .project-details.is-open {
+    grid-template-rows: 1fr;
+    visibility: visible;
+    transition-delay: 0s;
+  }
+
   .field {
     width: 100%;
     background: var(--color-surface);
@@ -275,7 +298,8 @@ html.loading {
       transform: none;
     }
 
-    .nav-link::after {
+    .nav-link::after,
+    .js .project-details {
       transition: none;
     }
   }

@@ -299,6 +299,8 @@ The project card is the heaviest object on the page, and the only card in the sy
 - **Border:** 1px, with a mono path notched into the top edge at the card's left padding.
 - **Internal Padding:** 20px, 28px at the top on small screens; 32px, 36px at the top from 768px wide. Asanoha occupies the top-right corner behind the content; a Hairline divider separates the technology row.
 
+- **Expanded:** "More info" is a button that opens the rest of the card in place (420ms, instant under reduced motion) and reads "Less info" while open. A second "Less info" button stays at the bottom of the viewport while the panel is being read; it closes the panel and returns to the top of the card. The panel holds an overview, features, captures, engineering notes and the link to the project. Its captures carry no scanlines, so their interface text stays legible.
+
 ### Inputs / Fields
 - **Style:** Zinc Surface, 1px Strong Hairline border, gently rounded (8px), cyan caret. Mono label above in Muted Grey.
 - **Focus:** The system 2px cyan outline offset 3px.
